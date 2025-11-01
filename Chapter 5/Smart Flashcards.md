@@ -1,0 +1,1 @@
+Create 10 flashcards from our lesson on 'content marketing frameworks.' Format them as question/answer pairs. Then, organize them into a 30-day spaced repetition schedule, telling me which cards to review on day 1, day 2, day 7, day 16, and day 30.
